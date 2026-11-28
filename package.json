@@ -18,7 +18,7 @@
     "cheerio": "^1.2.0",
     "insecam-api": "^0.0.3",
     "lucide-react": "^0.576.0",
-    "next": "16.1.6",
+    "next": "16.4.6",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "react-player": "^3.4.0",
@@ -38,6 +38,6 @@
     "copy-webpack-plugin": "^14.0.0",
     "jsdom": "^28.1.0",
     "typescript": "^5",
-    "vitest": "^4.0.18"
+    "vitest": "^4.1.11"
   }
 }
